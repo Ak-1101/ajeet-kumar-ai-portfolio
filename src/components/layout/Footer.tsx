@@ -1,5 +1,6 @@
 import React from 'react';
 import Link from 'next/link';
+import Image from 'next/image';
 import { Mail, Phone, MapPin, Linkedin, Github, Shield, Heart } from 'lucide-react';
 
 export function Footer() {
@@ -9,14 +10,18 @@ export function Footer() {
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-10">
           {/* Identity & Tagline */}
           <div className="space-y-4">
-            <div className="flex items-center gap-3">
-              <div className="w-9 h-9 rounded-xl bg-gradient-to-tr from-cyan-500 to-blue-600 flex items-center justify-center font-bold text-white shadow-md shadow-cyan-500/20">
-                AK
-              </div>
-              <div>
-                <span className="font-bold text-base text-slate-100">Ajeet Kumar</span>
-                <p className="text-xs text-cyan-400 font-medium">Software Engineer & AI/ML Trainer</p>
-              </div>
+            <Link href="/" className="block w-48 aspect-[3/2] rounded-2xl overflow-hidden border border-slate-700/80 shadow-lg bg-[#050a18] hover:scale-[1.02] transition-transform">
+              <Image
+                src="/assets/ajeet-kumar-logo.png"
+                alt="Ajeet Kumar Official Logo — AI, Data Science, Analytics, Technology"
+                width={192}
+                height={128}
+                className="w-full h-full object-cover"
+              />
+            </Link>
+            <div>
+              <span className="font-bold text-base text-slate-100">Ajeet Kumar</span>
+              <p className="text-xs text-cyan-400 font-medium">Software Engineer &amp; AI/ML Trainer</p>
             </div>
             <p className="text-slate-400 text-xs leading-relaxed">
               &quot;Bridging AI, Industry & Education&quot; — delivering modern Generative AI, Agentic AI, and

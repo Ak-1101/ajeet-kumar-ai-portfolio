@@ -24,8 +24,11 @@ export function Hero({ profile }: HeroProps) {
           <div className="lg:col-span-7 space-y-6 text-center lg:text-left">
             {/* Status Pill */}
             <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-cyan-950/60 border border-cyan-700/40 text-cyan-300 text-xs font-medium shadow-inner">
-              <span className="w-2 h-2 rounded-full bg-cyan-400 animate-ping" />
-              <span>Available for Technical Training, Consulting & AI Mentorship</span>
+              <span className="relative flex h-2.5 w-2.5">
+                <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-cyan-400 opacity-75" />
+                <span className="relative inline-flex rounded-full h-2.5 w-2.5 bg-cyan-400" />
+              </span>
+              <span>Available for Technical Training, Consulting &amp; AI Mentorship</span>
             </div>
 
             {/* Headline & Name */}

@@ -1,6 +1,7 @@
 'use client';
 
 import React, { useState } from 'react';
+import Image from 'next/image';
 import { useRouter } from 'next/navigation';
 import { Shield, Lock, Mail, ArrowRight, Loader2, AlertCircle, Eye, EyeOff } from 'lucide-react';
 
@@ -41,9 +42,15 @@ export default function AdminLoginPage() {
   return (
     <div className="min-h-screen bg-[#060a14] flex items-center justify-center p-4">
       <div className="max-w-md w-full space-y-6">
-        <div className="text-center space-y-2">
-          <div className="w-12 h-12 rounded-2xl bg-gradient-to-tr from-cyan-500 to-blue-600 flex items-center justify-center mx-auto shadow-xl shadow-cyan-500/25">
-            <Shield className="w-6 h-6 text-white" />
+        <div className="text-center space-y-3">
+          <div className="w-36 aspect-[3/2] rounded-2xl overflow-hidden mx-auto border border-cyan-500/40 shadow-xl shadow-cyan-500/20 bg-[#050a18]">
+            <Image
+              src="/assets/ajeet-kumar-logo.png"
+              alt="Ajeet Kumar Brand Logo"
+              width={144}
+              height={96}
+              className="w-full h-full object-cover"
+            />
           </div>
           <h1 className="text-2xl font-black text-white">Administrator Access</h1>
           <p className="text-xs text-slate-400">

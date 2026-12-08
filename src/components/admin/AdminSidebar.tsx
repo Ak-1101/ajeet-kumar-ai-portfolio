@@ -2,6 +2,7 @@
 
 import React, { useState } from 'react';
 import Link from 'next/link';
+import Image from 'next/image';
 import { usePathname } from 'next/navigation';
 import {
   LayoutDashboard,
@@ -79,8 +80,14 @@ export function AdminSidebar() {
         <div className="space-y-6">
           {/* Logo & Portal Info */}
           <div className="hidden md:flex items-center gap-3 px-2 py-3 border-b border-slate-800">
-            <div className="w-9 h-9 rounded-xl bg-gradient-to-tr from-cyan-500 to-blue-600 flex items-center justify-center font-bold text-white shadow-md shadow-cyan-500/20">
-              AK
+            <div className="w-12 h-8 rounded-lg overflow-hidden border border-cyan-500/40 shadow-md shadow-cyan-500/20 shrink-0 bg-[#050a18]">
+              <Image
+                src="/assets/ajeet-kumar-logo.png"
+                alt="AK Logo"
+                width={48}
+                height={32}
+                className="w-full h-full object-cover"
+              />
             </div>
             <div>
               <p className="font-bold text-sm text-white">Ajeet Kumar</p>

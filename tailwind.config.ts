@@ -43,6 +43,11 @@ const config: Config = {
         border: "hsl(var(--border))",
         input: "hsl(var(--input))",
         ring: "hsl(var(--ring))",
+        // Official Brand Palette (Day Mode)
+        navy: "#1F1F68",        // Primary Navy Blue
+        skyblue: "#0096D9",     // Secondary Sky Blue
+        green: "#A4CE3A",       // Accent Green
+        // Dark mode Accents
         brand: {
           50: "#eff8ff",
           100: "#dbeafe",
